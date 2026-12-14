@@ -2,8 +2,6 @@
 
 在试用额度内优先验证日常必须使用的目标。固定设备、接入网络和测试时段，每次只切换一个变量。
 
-![烤肉云试用验收：先测导入、验证常用目标、对照候选地区](assets/overview.svg)
-
 | 要验证的项目 | 建议操作 | 记录 |
 | --- | --- | --- |
 | 客户端导入 | 导入个人订阅并刷新一次 | 版本、是否出现节点、错误类别 |
@@ -13,4 +11,4 @@
 
 试用阶段先用小请求，避免大文件耗尽额度。烤肉云节点地区包括香港、日本、美国、新加坡，支持 VLESS。本文提供验证方法，结果由你的实际网络和节点决定。
 
-[注册烤肉云领取 1 GB 试用](https://kaoji.kaorouyun.com/?aff=GitHub#/register)。通过此链接付费，我可能获得佣金。试用后可按[套餐核对指南](https://github.com/miamia0824/kaorouyun-clash-guide#需要开通订阅时)判断是否购买。
+[注册烤肉云领取 1 GB 试用](https://kaoji.kaorouyun.com/?aff=GitHub#/register)。若通过此入口购买，我可能获得返佣。试用后可按[套餐核对指南](https://github.com/miamia0824/kaorouyun-clash-guide#需要开通订阅时)判断是否购买。
