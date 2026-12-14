@@ -11,4 +11,4 @@
 
 试用阶段先用小请求，避免大文件耗尽额度。烤肉云节点地区包括香港、日本、美国、新加坡，支持 VLESS。本文提供验证方法，结果由你的实际网络和节点决定。
 
-[注册烤肉云领取 1 GB 试用](https://kaoji.kaorouyun.com/?aff=GitHub#/register)。若通过此入口购买，我可能获得返佣。试用后可按[套餐核对指南](https://github.com/miamia0824/kaorouyun-clash-guide#需要开通订阅时)判断是否购买。
+[注册烤肉云领取 1 GB 试用](https://kaoji.kaorouyun.com/?aff=GitHub#/register)。试用后可按[套餐核对指南](https://github.com/miamia0824/kaorouyun-clash-guide#需要开通订阅时)判断是否购买。
